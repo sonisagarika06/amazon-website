@@ -1,0 +1,22 @@
+*{
+    font-family: 'Times New Roman';
+}
+h1{
+    color: greenyellow;
+}
+p{
+    color: blue;
+}
+button{
+    color: blueviolet;
+}
+h3{
+    text-align: center;
+    text-transform: uppercase;
+}
+#outer{
+    font-size: 25px;
+}
+#inner{
+    font-size: 10px;
+}

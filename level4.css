@@ -1,0 +1,61 @@
+/*body{
+
+   text-align: center;
+}
+div{
+    height:100px ;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block;
+}
+#container{
+    height: 200px;
+    width: 800px;
+    display: flex;
+    flex-direction: column;
+    flex-direction: row;
+}
+#one{
+    background-color: green;
+}
+#two{
+    background-color: red;
+}
+#three{
+    background-color: pink;
+}
+#four{
+    background-color: blueviolet;
+}
+#five{
+    background-color: blue;
+}  */
+  /*use flexbox to place all them spaced equaly in the single line*/
+
+  .navbar ul{
+    background-color: pink;
+    display: flex;
+    justify-content: space-evenly;
+  }
+  a{
+    text-decoration: none;
+    color: black;
+    
+  }
+  li{
+    list-style-type: none;
+  }
+    /*practice set-use flexbox to center one div inside another div */
+  .outer{
+    height: 400px;
+    width: 400px;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .inner{
+    height: 100px;
+    width: 100px;
+    background-color: red;
+  }
