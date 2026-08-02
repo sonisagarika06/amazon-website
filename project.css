@@ -229,5 +229,135 @@ ul a{
          padding-top: 5px;
 
 }
+/* =================== MOBILE RESPONSIVE =================== */
+
+@media screen and (max-width:768px){
+
+/* Navbar */
+.navbar{
+    height:auto;
+    flex-wrap:wrap;
+    justify-content:center;
+    padding:10px;
+    gap:10px;
+}
+
+.nav-logo{
+    width:90px;
+    height:60px;
+}
+
+.logo{
+    width:100%;
+    height:50px;
+}
+
+.nav-address,
+.nav-signin,
+.nav-return,
+.nav-cart{
+    font-size:14px;
+}
+
+.nav-search{
+    width:95%;
+    order:5;
+}
+
+.search-select{
+    width:60px;
+}
+
+.search-input{
+    width:100%;
+}
+
+/* Panel */
+
+.pannel{
+    flex-direction:column;
+    height:auto;
+    padding:10px;
+}
+
+.pannel-all{
+    margin-bottom:10px;
+}
+
+.pannel-ops{
+    width:100%;
+    text-align:center;
+}
+
+.pannel-ops p{
+    display:block;
+    margin:8px 0;
+}
+
+.pannel-deals{
+    margin-top:10px;
+    text-align:center;
+}
+
+/* Hero */
+
+.hero-section{
+    height:220px;
+    background-position:center;
+}
+
+.hero-msg{
+    width:95%;
+    height:auto;
+    padding:10px;
+    font-size:13px;
+    text-align:center;
+}
+
+/* Shop Section */
+
+.shop-section{
+    justify-content:center;
+}
+
+.box{
+    width:90%;
+    height:auto;
+}
+
+.box-img{
+    height:220px;
+}
+
+/* Footer */
+
+.foot-pannel2{
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+    height:auto;
+    padding:20px;
+}
+
+ul{
+    margin:20px 0;
+}
+
+.foot-pannel3{
+    height:80px;
+}
+
+.foot-pannel4{
+    height:auto;
+    padding:20px;
+}
+
+.pages a{
+    display:block;
+    margin:8px 0;
+}
+
+}
+
 
 
